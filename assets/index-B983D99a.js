@@ -216,8 +216,30 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                 text-emerald-300\r
                 `,children:`100%`}),(0,A.jsx)(`p`,{className:`\r
                 text-white/80\r
-                `,children:`Customer Satisfaction`})]})]})]})})]})}var Pr=`/shaz-tree-landscaping/assets/about-DkFJs0OK.webp`;function Fr(){return(0,A.jsxs)(`section`,{id:`about`,className:`relative py-24 bg-gradient-to-br from-emerald-50 via-white to-emerald-100 overflow-hidden `,children:[(0,A.jsx)(`div`,{className:` absolute top-0 right-0 w-96 h-96 bg-emerald-200 rounded-full blur-3xl opacity-40 `}),(0,A.jsx)(`div`,{className:` absolute bottom-0 left-0 w-72\r
- h-72\r
+                `,children:`Customer Satisfaction`})]})]})]})})]})}var Pr=`/shaz-tree-landscaping/assets/about-DkFJs0OK.webp`;function Fr(){return(0,A.jsxs)(`section`,{id:`about`,className:`\r
+      relative\r
+      py-24\r
+      bg-gradient-to-br\r
+      from-emerald-50\r
+      via-white\r
+      to-emerald-100\r
+      overflow-hidden\r
+      `,children:[(0,A.jsx)(`div`,{className:`\r
+        absolute\r
+        top-0\r
+        right-0\r
+        w-96\r
+        h-96\r
+        bg-emerald-200\r
+        rounded-full\r
+        blur-3xl\r
+        opacity-40\r
+        `}),(0,A.jsx)(`div`,{className:`\r
+        absolute\r
+        bottom-0\r
+        left-0\r
+        w-72\r
+        h-72\r
         bg-emerald-100\r
         rounded-full\r
         blur-3xl\r
@@ -242,7 +264,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
             h-48\r
             bg-emerald-200\r
             rounded-full\r
-            `}),(0,A.jsx)(`img`,{src:Pr,alt:`Shaz Tree & Landscaping Team`,className:`\r
+            `}),(0,A.jsx)(`img`,{src:Pr,alt:`Shaz Tree & Landscaping Team`,loading:`lazy`,decoding:`async`,className:`\r
             relative\r
             rounded-[2.5rem]\r
             shadow-2xl\r
@@ -357,7 +379,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                   relative\r
                   h-60\r
                   overflow-hidden\r
-                  `,children:[(0,A.jsx)(`img`,{src:e.image,alt:e.title,className:`\r
+                  `,children:[(0,A.jsx)(`img`,{src:e.image,alt:e.title,loading:`lazy`,decoding:`async`,className:`\r
                     w-full\r
                     h-full\r
                     object-cover\r
@@ -659,7 +681,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                 `,children:[(0,A.jsx)(`div`,{className:`\r
                   h-60\r
                   overflow-hidden\r
-                  `,children:(0,A.jsx)(`img`,{src:n.image,alt:n.title,className:`\r
+                  `,children:(0,A.jsx)(`img`,{src:n.image,alt:n.title,loading:`lazy`,decoding:`async`,className:`\r
                     w-full\r
                     h-full\r
                     object-cover\r
@@ -689,7 +711,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                           block\r
                           mt-4\r
                           text-gray-700\r
-                          `,children:n.fullText})]}),(0,A.jsxs)(`button`,{onClick:()=>t(e===r?null:r),className:`\r
+                          `,children:n.fullText})]}),(0,A.jsxs)(`button`,{onClick:()=>t(e===r?null:r),"aria-label":e===r?`Read less`:`Read more`,className:`\r
                     mt-6\r
                     inline-flex\r
                     items-center\r
@@ -699,8 +721,11 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
                     hover:text-emerald-900\r
                     transition\r
                     `,children:[e===r?`Read Less`:`Read More`,(0,A.jsx)(Dr,{className:`
+
                       transition
+
                       ${e===r?`rotate-90`:``}
+
                       `})]})]})]},r))})]})]})}function Kr(){return(0,A.jsx)(`section`,{className:`\r
       py-28\r
       bg-gradient-to-br\r
