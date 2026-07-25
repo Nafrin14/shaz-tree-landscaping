@@ -77,7 +77,7 @@ text-gray-700\r
       flex\r
       items-center\r
       overflow-hidden\r
-      `,children:[(0,j.jsx)(`img`,{src:jr,alt:`Shaz Tree & Landscaping`,className:`\r
+      `,children:[(0,j.jsx)(`img`,{src:jr,alt:`Shaz Tree & Landscaping professional tree service`,className:`\r
         absolute\r
         inset-0\r
         w-full\r
@@ -170,19 +170,19 @@ text-gray-700\r
             flex\r
             flex-wrap\r
             gap-12\r
-            `,children:[(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`h3`,{className:`\r
+            `,children:[(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
                 text-4xl\r
                 font-black\r
                 text-emerald-300\r
                 `,children:`10+`}),(0,j.jsx)(`p`,{className:`\r
                 text-white/80\r
-                `,children:`Years Experience`})]}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`h3`,{className:`\r
+                `,children:`Years Experience`})]}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
                 text-4xl\r
                 font-black\r
                 text-emerald-300\r
                 `,children:`500+`}),(0,j.jsx)(`p`,{className:`\r
                 text-white/80\r
-                `,children:`Projects Completed`})]}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`h3`,{className:`\r
+                `,children:`Projects Completed`})]}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
                 text-4xl\r
                 font-black\r
                 text-emerald-300\r
@@ -369,7 +369,7 @@ text-gray-700\r
                     font-bold\r
                     hover:text-emerald-900\r
                     transition\r
-                    `,children:`Learn More →`})]})]},t))})]})]})}function Hr(){return(0,j.jsx)(`section`,{id:`contact`,className:`\r
+                    `,children:`Learn More →`})]})]},t))})]})]})}function Hr(){let[e,t]=(0,x.useState)(!1);return(0,j.jsx)(`section`,{id:`contact`,className:`\r
       py-24\r
       bg-emerald-50\r
       `,children:(0,j.jsxs)(`div`,{className:`\r
@@ -394,7 +394,6 @@ text-gray-700\r
             md:text-5xl\r
             font-black\r
             leading-tight\r
-            text-emerald-950\r
             `,children:[`Get Your Free`,(0,j.jsx)(`br`,{}),`Tree Service Estimate`]}),(0,j.jsx)(`p`,{className:`\r
             mt-4\r
             text-gray-600\r
@@ -402,13 +401,9 @@ text-gray-700\r
             leading-relaxed\r
             max-w-lg\r
             `,children:`Need professional tree care or landscaping services? Contact our team today and get a free consultation for your property.`}),(0,j.jsxs)(`div`,{className:`\r
-            mt-5\r
-            space-y-4\r
-            `,children:[(0,j.jsxs)(`div`,{className:`\r
-              flex\r
-              items-center\r
-              gap-4\r
-              `,children:[(0,j.jsx)(`div`,{className:`\r
+            mt-8\r
+            space-y-5\r
+            `,children:[(0,j.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,j.jsx)(`div`,{className:`\r
                 w-12\r
                 h-12\r
                 rounded-full\r
@@ -417,17 +412,7 @@ text-gray-700\r
                 flex\r
                 items-center\r
                 justify-center\r
-                `,children:(0,j.jsx)(_r,{size:20})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
-                  text-gray-500\r
-                  text-sm\r
-                  `,children:`Call Us`}),(0,j.jsx)(`p`,{className:`\r
-                  font-bold\r
-                  text-emerald-950\r
-                  `,children:`716-321-5999`})]})]}),(0,j.jsxs)(`div`,{className:`\r
-              flex\r
-              items-center\r
-              gap-4\r
-              `,children:[(0,j.jsx)(`div`,{className:`\r
+                `,children:(0,j.jsx)(_r,{})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`text-gray-500 text-sm`,children:`Call Us`}),(0,j.jsx)(`p`,{className:`font-bold text-emerald-950`,children:`716-321-5999`})]})]}),(0,j.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,j.jsx)(`div`,{className:`\r
                 w-12\r
                 h-12\r
                 rounded-full\r
@@ -436,17 +421,7 @@ text-gray-700\r
                 flex\r
                 items-center\r
                 justify-center\r
-                `,children:(0,j.jsx)(br,{size:20})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
-                  text-gray-500\r
-                  text-sm\r
-                  `,children:`Email`}),(0,j.jsx)(`p`,{className:`\r
-                  font-bold\r
-                  text-emerald-950\r
-                  `})]})]}),(0,j.jsxs)(`div`,{className:`\r
-              flex\r
-              items-center\r
-              gap-4\r
-              `,children:[(0,j.jsx)(`div`,{className:`\r
+                `,children:(0,j.jsx)(br,{})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`text-gray-500 text-sm`,children:`Email`}),(0,j.jsx)(`p`,{className:`font-bold text-emerald-950`,children:`info@shaztrees.com`})]})]}),(0,j.jsxs)(`div`,{className:`flex items-center gap-4`,children:[(0,j.jsx)(`div`,{className:`\r
                 w-12\r
                 h-12\r
                 rounded-full\r
@@ -455,13 +430,7 @@ text-gray-700\r
                 flex\r
                 items-center\r
                 justify-center\r
-                `,children:(0,j.jsx)(yr,{size:20})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`\r
-                  text-gray-500\r
-                  text-sm\r
-                  `,children:`Location`}),(0,j.jsx)(`p`,{className:`\r
-                  font-bold\r
-                  text-emerald-950\r
-                  `,children:`9950 county rd Clarence, Buffalo, New York`})]})]})]})]}),(0,j.jsxs)(`div`,{className:`\r
+                `,children:(0,j.jsx)(yr,{})}),(0,j.jsxs)(`div`,{children:[(0,j.jsx)(`p`,{className:`text-gray-500 text-sm`,children:`Location`}),(0,j.jsx)(`p`,{className:`font-bold text-emerald-950`,children:`Buffalo, New York`})]})]})]})]}),(0,j.jsxs)(`div`,{className:`\r
           bg-white\r
           rounded-3xl\r
           p-6\r
@@ -474,7 +443,14 @@ text-gray-700\r
             font-black\r
             text-emerald-950\r
             mb-5\r
-            `,children:`Request Free Estimate`}),(0,j.jsx)(`iframe`,{src:`https://link.kdlead.com/widget/form/C9G82jkZvTAdF0WpgGDL`,style:{width:`100%`,height:`1050px`,border:`none`,borderRadius:`8px`,overflow:`hidden`},scrolling:`no`,id:`inline-C9G82jkZvTAdF0WpgGDL`,title:`Shaz Tree & Landscaping`})]})]})})}function Ur(){let e=[`Tree Removal`,`Tree Trimming`,`Stump Grinding`,`Emergency Tree Service`,`Landscaping`],t=[{name:`Home`,id:`home`},{name:`About`,id:`about`},{name:`Services`,id:`services`},{name:`Blog`,id:`blog`},{name:`Contact`,id:`contact`}],n=e=>{document.getElementById(e)?.scrollIntoView({behavior:`smooth`})};return(0,j.jsxs)(`footer`,{className:`bg-emerald-950 text-white`,children:[(0,j.jsxs)(`div`,{className:`\r
+            `,children:`Request Free Estimate`}),!e&&(0,j.jsx)(`div`,{className:`\r
+                h-[900px]\r
+                flex\r
+                items-center\r
+                justify-center\r
+                text-emerald-700\r
+                font-semibold\r
+                `,children:`Loading Form...`}),(0,j.jsx)(`iframe`,{src:`https://link.kdlead.com/widget/form/C9G82jkZvTAdF0WpgGDL`,onLoad:()=>t(!0),loading:`lazy`,style:{width:`100%`,height:`900px`,border:`none`,borderRadius:`8px`},scrolling:`no`,title:`Shaz Tree & Landscaping Contact Form`})]})]})})}function Ur(){let e=[`Tree Removal`,`Tree Trimming`,`Stump Grinding`,`Emergency Tree Service`,`Landscaping`],t=[{name:`Home`,id:`home`},{name:`About`,id:`about`},{name:`Services`,id:`services`},{name:`Blog`,id:`blog`},{name:`Contact`,id:`contact`}],n=e=>{document.getElementById(e)?.scrollIntoView({behavior:`smooth`})};return(0,j.jsxs)(`footer`,{className:`bg-emerald-950 text-white`,children:[(0,j.jsxs)(`div`,{className:`\r
         max-w-7xl\r
         mx-auto\r
         px-6\r
